@@ -1,4 +1,6 @@
-Welcome to the Sora wiki!
+# Sora
+
+## Welcome to the Sora wiki!
 
 As Considered, Sora will be a toolkit that help researchers and engineers working with Machine Learning (ML) and Deep Learning (DL) methods and models.
 
